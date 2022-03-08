@@ -7,6 +7,8 @@ The V1 handheld hardware package consists of:
 * Micro-USB USB hub
 * USB GPS receiver
 * USB battery
+* 3D printed bezel
+* 3D printed support for Raspberry Pi
 
 Handheld exterior:
 
